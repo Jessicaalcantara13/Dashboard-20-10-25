@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de IA para Directivos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .prose { max-width: none; }
+        .prose h5 { font-size: 1.1em; font-weight: 700; margin-top: 1.5rem; margin-bottom: 0.5rem; color: #374151; }
+        .prose h6 { font-size: 1em; font-weight: 600; margin-top: 1.25rem; margin-bottom: 0.5rem; color: #4b5563; }
+        .prose p { margin-bottom: 1em; line-height: 1.6; }
+        .prose ul { list-style-type: disc; list-style-position: outside; padding-left: 1.5rem; }
+        .prose li { margin-bottom: 0.5em; }
+        .prose strong { color: #1f2937; }
+        .prose em { color: #6b7280; }
+        .accordion-content { display: none; overflow: hidden; transition: max-height 0.5s ease-in-out; max-height: 0; }
+        .accordion-content.active { display: block; max-height: 15000px; }
+        .accordion-title { cursor: pointer; }
+        .accordion-title .arrow { transition: transform 0.3s ease; }
+        .accordion-title.active .arrow { transform: rotate(90deg); }
+        .sub-accordion-title .plus { transition: transform 0.3s ease; }
+        .sub-accordion-title.active .plus { transform: rotate(45deg); }
+    </style>
+</head>
+<body class="bg-gray-50 antialiased">
+
+    <div class="container mx-auto max-w-4xl py-12 px-4">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800 leading-tight">Guía de IA para Directivos</h1>
+            <p class="text-xl text-blue-600 font-semibold mt-2">De Datos a Decisiones Estratégicas</p>
+        </header>
+
+        <div class="bg-white p-8 rounded-xl shadow-lg border border-gray-200 mb-10">
+            <h2 class="text-2xl font-bold text-gray-700 mb-4 border-b pb-2">Introducción</h2>
+            <p class="text-gray-600 leading-relaxed">Esta guía está diseñada para líderes. El objetivo no es enseñarle a usar una herramienta, sino a apalancar un activo estratégico (su IA personalizada) para mejorar la toma de decisions, optimizar la operación y descubrir oportunidades.<br><br>El sistema de IA está conectado directamente a sus fuentes de datos (ERP, finanzas, CRM, logística). Su valor no está en buscar datos, sino en sintetizar información compleja para responder preguntas de negocio de alto nivel.</p>
+        </div>
+        
+        <div id="accordion-container" class="space-y-6">
+            <!-- Step 1 -->
+            <div class="bg-white rounded-xl shadow-lg border border-gray-200">
+                <div class="accordion-title flex justify-between items-center p-6">
+                    <h3 class="text-xl font-bold text-gray-700 flex items-center"><span class="bg-blue-600 text-white rounded-full h-8 w-8 flex items-center justify-center font-bold mr-4">1</span>Cómo Formular Preguntas de Alto Impacto</h3>
+                    <svg class="w-6 h-6 text-blue-600 arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+                <div class="accordion-content px-6 pb-6 pl-20 prose">
+                    <p class="text-gray-700 bg-blue-50 p-4 rounded-lg border border-blue-200 leading-relaxed"><strong>Principio Fundamental:</strong> La calidad del análisis de la IA depende al 100% de la precisión de tus instrucciones. Trata a la IA como un analista experto: necesita directrices claras.</p>
+                    <div class="space-y-4 mt-6">
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">Los 3 Elementos de una Instrucción Estratégica</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <h6>1. Contexto (El "Para Qué")</h6><p>Define tu necesidad estratégica. ¿Es para el Consejo, un presupuesto, una auditoría?</p><p><em>Mal: "Dame las ventas del 'Escáner X'."</em><br><strong>Bien: "Preparo el QBR para el Consejo. Necesito la rentabilidad (margen bruto) del 'Escáner X' en Q3, comparada con el 'Escáner Y'."</strong></p>
+                                <h6>2. Tarea (El "Verbo Estratégico")</h6><p>Sé explícito sobre el tipo de análisis que buscas.</p><ul><li>Analiza: "Analiza la causa raíz de la caída del 10% en ventas en la Región Norte."</li><li>Compara: "Compara el desempeño (Volumen vs. Margen) de mis 5 líneas de producto principales."</li></ul>
+                                <h6>3. Especificidad (El "Alcance")</h6><p>Elimina la ambigüedad. Delimita la solicitud usando tus KPIs, fechas y estructuras de negocio.</p><p><em>Mal: "¿Cómo vamos en el norte?"</em><br><strong>Bien: "Muéstrame el cumplimiento del 'forecast' de ventas (% y MXN) de la Gerencia Norte, desglosado por 'Sales Rep', para octubre 2024."</strong></p>
+                            </div>
+                        </div>
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">Técnicas para Resultados de Nivel Directivo</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                               <h6>1. Usa la Fórmula "Rol-Tarea-Contexto-Formato" (R-T-C-F):</h6>
+                               <ul>
+                                   <li><strong>Rol:</strong> "Actúa como mi Director de Finanzas (CFO)."</li>
+                                   <li><strong>Tarea:</strong> "Analiza la estructura de costos operativos..."</li>
+                                   <li><strong>Contexto:</strong> "...de los últimos 6 meses e identifica las 3 principales desviaciones contra el presupuesto."</li>
+                                   <li><strong>Formato:</strong> "Preséntalo en una tabla resumida."</li>
+                               </ul>
+                               <h6>2. Itera (Haz "Drill Down"):</h6>
+                               <p>Usa la IA para profundizar en los datos con preguntas de seguimiento.</p>
+                               <ul>
+                                   <li><strong>Tú (Nivel 1):</strong> "Muéstrame los 5 productos con menor rotación."</li>
+                                   <li><strong>IA:</strong> [Genera la lista]</li>
+                                   <li><strong>Tú (Nivel 2):</strong> "De esa lista, ¿cuáles están asociados a órdenes de compra futuras ya colocadas?"</li>
+                               </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="bg-white rounded-xl shadow-lg border border-gray-200">
+                <div class="accordion-title flex justify-between items-center p-6">
+                    <h3 class="text-xl font-bold text-gray-700 flex items-center"><span class="bg-blue-600 text-white rounded-full h-8 w-8 flex items-center justify-center font-bold mr-4">2</span>Gestión de Riesgos: Qué Errores Evitar</h3>
+                    <svg class="w-6 h-6 text-blue-600 arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+                <div class="accordion-content px-6 pb-6 pl-20 prose">
+                    <p class="text-gray-700 bg-blue-50 p-4 rounded-lg border border-blue-200 leading-relaxed">La IA es un multiplicador de eficiencia, pero también de errores. Es crucial entender sus limitaciones para la toma de decisiones.</p>
+                    <div class="space-y-4 mt-6">
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">1. Riesgo: "Alucinaciones" (Datos Inventados)</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>Qué es:</strong> Es el riesgo más crítico. La IA inventa una respuesta que parece plausible y profesional cuando no encuentra el dato real (ej. "la auditoría concluyó X", cuando esa auditoría nunca sucedió).</p>
+                                <p><strong>Prevención:</strong></p>
+                                <ul>
+                                    <li><strong>Exigir Fuentes:</strong> Preguntar siempre: "¿Cuál es el documento fuente (ID, reporte) para esa afirmación?"</li>
+                                    <li><strong>Regla de Oro (Validación Humana):</strong> Cualquier dato que fundamente una decisión estratégica (financiera, legal, de personal) DEBE ser validado por el líder del área (CFO, COO) contra el sistema fuente.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">2. Riesgo: La IA es Literal, no Intuitiva</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>Qué es:</strong> La IA no entiende el "olfato" de negocio, la jerga interna (ej. "Proyecto Fénix") ni conceptos subjetivos (ej. "clientes enojados").</p>
+                                <p><strong>Prevención:</strong></p>
+                                <ul>
+                                    <li><strong>Usar Nomenclatura Oficial:</strong> Utilizar siempre los nombres formales de proyectos, KPIs, regiones y centros de costo.</li>
+                                    <li><strong>Cuantificar lo Subjetivo:</strong> Traducir conceptos abstractos a datos medibles.<br><em>Mal: "¿Qué clientes están 'enojados'?"</em><br><strong>Bien: "Lista clientes con > 2 tickets de servicio este mes" o "Identifica clientes con caída de compras > 20% vs. el trimestre anterior."</strong></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">3. Riesgo: "Basura Entra, Basura Sale" (Datos de Mala Calidad)</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>Qué es:</strong> La IA es un espejo de la calidad de sus datos. Si el CRM o ERP están desactualizados o tienen errores, la IA presentará análisis erróneos con total confianza (ej. un 'forecast' basado en un pipeline obsoleto).</p>
+                                <p><strong>Prevención (Usar la IA como Auditor):</strong></p>
+                                <ul>
+                                    <li>Use la IA para encontrar fallas en los datos (ej. "Identifica órdenes de compra abiertas > 90 días" o "¿Cuántos clientes en el CRM no tienen un contacto asignado?").</li>
+                                    <li>Al detectar inconsistencias, dirija a su equipo a corregir la disciplina de captura de datos en el sistema fuente.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">4. Riesgo: Datos Desfasados (Falta de Sincronización)</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>Qué es:</strong> La IA no es una foto en tiempo real (segundo a segundo). Los datos pueden tener un desfase (actualizarse cada hora, cada noche, etc.).</p>
+                                <p><strong>Prevención:</strong></p>
+                                <ul>
+                                    <li><strong>Entender el "Cuándo":</strong> Preguntar: "¿Cuál es tu última hora de corte para datos financieros?" o "¿Cuándo fue la última sincronización con inventarios?"</li>
+                                    <li><strong>Usar la Herramienta Correcta:</strong><br><strong>IA:</strong> Para análisis estratégico y táctico (tendencias, análisis mensual/semanal).<br><strong>ERP / Sistemas Transaccionales:</strong> Para operación minuto-a-minuto (ej. "¿Dónde está el camión ahora?").</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="bg-white rounded-xl shadow-lg border border-gray-200">
+                <div class="accordion-title flex justify-between items-center p-6">
+                    <h3 class="text-xl font-bold text-gray-700 flex items-center"><span class="bg-blue-600 text-white rounded-full h-8 w-8 flex items-center justify-center font-bold mr-4">3</span>De la Guía a la Acción: Plan de Adopción</h3>
+                    <svg class="w-6 h-6 text-blue-600 arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+                <div class="accordion-content px-6 pb-6 pl-20 prose">
+                    <p class="text-gray-700 bg-blue-50 p-4 rounded-lg border border-blue-200 leading-relaxed">El objetivo no es memorizar preguntas, sino desarrollar el hábito de delegar el análisis de datos a la IA, liberando su tiempo para la toma de decisiones estratégicas.</p>
+                     <div class="space-y-4 mt-6">
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">1. Principio Clave: No es un Examen, es una Conversación</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>El Error Común:</strong> Tratar a la IA como un motor de búsqueda que debe dar la respuesta perfecta a la primera.</p>
+                                <p><strong>La Acción Correcta:</strong> Trátala como a un analista. Itera y refina la respuesta con preguntas de seguimiento cortas:</p>
+                                <ul>
+                                    <li>"Excelente. Ahora filtra eso solo para la Región Norte."</li>
+                                    <li>"Compara esa cifra contra el presupuesto."</li>
+                                    <li>"Resume los 3 puntos clave de esa tabla."</li>
+                                    <li>"Pon eso en un gráfico de barras."</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">2. Cómo Empezar Hoy: La "Regla del 3"</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>El Problema:</strong> Un catálogo de 100+ preguntas es abrumador.</p>
+                                <p><strong>La Acción:</strong> Elige solo 3 preguntas que resuelvan tus 3 prioridades o problemas actuales.</p>
+                                <p><strong>El Hábito:</strong> Comprométete a hacerle a la IA esas 3 preguntas cada lunes por la mañana.</p>
+                                <p><strong>El Beneficio:</strong> Creas un hábito rápido y obtienes datos accionables para tu semana en menos de 5 minutos.</p>
+                            </div>
+                        </div>
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">3. El Cambio Cultural: Integración, no Tarea Adicional</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>El Riesgo:</strong> Que la IA se vea como "una herramienta más" o una tarea extra.</p>
+                                <p><strong>La Acción:</strong> Intégrala "en vivo" en tus reuniones (Comité Financiero, Revisión de Ventas).</p>
+                                <p><strong>El Escenario:</strong> Cuando en una junta alguien diga: "No tengo ese dato, te lo investigo...", detenlo.</p>
+                                <p><strong>La Nueva Cultura:</strong> Responde: "Hagamos la pregunta a la IA ahora mismo" y proyecta la pantalla. Esto cambia la reunión de "informativa" a "decisiva".</p>
+                            </div>
+                        </div>
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">4. La Mentalidad de Mejora: La IA Aprende de Ti</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <p><strong>El Contexto:</strong> Este sistema de IA fue personalizado y mejora con tu retroalimentación.</p>
+                                <p><strong>La Acción:</strong> Establece un canal de "mejora" simple (email o chat).</p>
+                                <p><strong>Qué Reportar:</strong></p>
+                                <ul>
+                                    <li>Si la IA no entiende un término interno lógico (ej. nombre de proyecto "Fénix").</li>
+                                    <li>Si la IA no encuentra un dato que sabes que existe.</li>
+                                </ul>
+                                <p><strong>Tu Rol:</strong> No eres solo un usuario; eres el entrenador clave que hará que la IA pase de ser "inteligente" a ser "estratégica".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Catalog -->
+            <div class="bg-white rounded-xl shadow-lg border border-gray-200">
+                <div class="accordion-title flex justify-between items-center p-6">
+                    <h3 class="text-xl font-bold text-gray-700 flex items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-white bg-blue-600 rounded-full p-1 mr-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+                        CATÁLOGO DE PREGUNTAS ESTRATÉGICAS
+                    </h3>
+                    <svg class="w-6 h-6 text-blue-600 arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </div>
+                <div class="accordion-content px-6 pb-6 pl-10">
+                    <div class="space-y-4 prose">
+                        <!-- Area 1: Dirección General -->
+                        <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">1. Dirección General</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <h5>Objetivo Clave:</h5>
+                                <p>Mantener el rumbo estratégico de la compañía, utilizando la IA como un "dashboard ejecutivo viviente" capaz de profundizar (drill down) en cualquier área que presente una desviación u oportunidad.</p>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>1. Salud y Rentabilidad del Negocio</h6>
+                                    <p class="text-sm italic">Propósito: Obtener un pulso rápido y preciso de la salud financiera y comercial de toda la empresa.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cómo va el 'Executive Scorecard' del mes (Ingresos vs. Presupuesto, Margen, EBITDA, Cuentas por Cobrar)?</li>
+                                        <li>¿Cuáles son las 3 variaciones más significativas del P&L (Estado de Resultados) contra el presupuesto y el 'forecast'?</li>
+                                        <li>¿Qué línea de negocio es la más/menos rentable? (¿Cuál subsidia a cuál?)</li>
+                                        <li>¿Cuál es la proyección de 'cash flow' y el riesgo de liquidez para los próximos 90 días?</li>
+                                        <li>¿Es saludable nuestra relación entre Costo de Adquisición (CAC) y Valor de Vida del Cliente (LTV)?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>2. Evaluación de Estrategia y Cumplimiento de Metas</h6>
+                                    <p class="text-sm italic">Propósito: Validar si la estrategia definida se está ejecutando correctamente y dando los resultados esperados.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Está funcionando la estrategia principal (ej. crecimiento en Sector Público vs. Privado)?</li>
+                                        <li>¿Cómo va el cumplimiento de los OKRs (o KPIs estratégicos) de mis reportes directos (Comercial, Finanzas, Operaciones)?</li>
+                                        <li>¿Qué tan bien se están desempeñando (ingresos, margen, adopción) los nuevos productos lanzados este año?</li>
+                                        <li>¿Cuál es nuestra participación de mercado o 'share of wallet' en los 10 clientes principales?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>3. Gestión de Riesgo y Oportunidades</h6>
+                                    <p class="text-sm italic">Propósito: Usar la IA como un vigía para identificar amenazas ocultas y oportunidades no evidentes.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>Riesgo de Concentración: ¿Dependemos demasiado de pocos clientes? ¿Alguno de los 'Top 10' muestra una tendencia de compra a la baja?</li>
+                                        <li>Riesgo de Inventario: ¿Cuál es el valor financiero total del sobre-stock (>120 días) y cuál es el mayor riesgo de obsolescencia?</li>
+                                        <li>Oportunidad de Venta Cruzada: ¿Qué clientes 'Clave' no nos están comprando todo el portafolio de productos (ej. compran Equipo A pero no Consumible B)?</li>
+                                        <li>Riesgo Operativo: ¿Cuáles son las 3 quejas o tickets de servicio más comunes de nuestros clientes 'AAA'?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>4. Optimización y Eficiencia Operativa (Visión Macro)</h6>
+                                    <p class="text-sm italic">Propósito: Analizar el costo y la eficiencia a nivel macro, no el detalle operativo.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es la tendencia del Gasto Operativo (OpEx) como % de los ingresos? ¿Qué centro de costos se está gastando más de lo presupuestado?</li>
+                                        <li>¿Cuál es el 'Costo por Servir' (Cost-to-Serve) promedio por región o tipo de cliente?</li>
+                                        <li>¿Cuál es nuestra 'Tasa de Pedidos Perfectos' (a tiempo, completos, sin errores) y cuál es la causa raíz principal de las fallas?</li>
+                                        <li>¿Dónde estamos perdiendo eficiencia en el Ciclo de Conversión de Efectivo (CCC)?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>5. Análisis de Mercado y Posicionamiento Competitivo</h6>
+                                    <p class="text-sm italic">Propósito: Entender el entorno externo, la posición frente a competidores y las tendencias emergentes.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuáles son las tendencias de demanda más significativas (qué tipo de productos crecen más rápido)?</li>
+                                        <li>¿Qué segmentos de clientes (hospitales, laboratorios) están creciendo más rápido?</li>
+                                        <li>¿Cómo se compara nuestro crecimiento contra el de los competidores (si hay datos)?</li>
+                                        <li>¿Por qué ganamos o perdemos licitaciones o cotizaciones clave?</li>
+                                        <li>¿Cuál es el perfil de nuestro "cliente ideal" (mayor rentabilidad y lealtad) y cuántos prospectos similares tenemos en el CRM?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Area 2: Dirección de Ventas -->
+                         <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">2. Dirección de Ventas</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <h5>Objetivo Clave:</h5>
+                                <p>Asegurar el cumplimiento de las metas de ingresos y construir un motor de ventas sostenible. Las preguntas se centran en gestionar el desempeño del equipo, la salud del pipeline y la rentabilidad.</p>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>1. Análisis de Desempeño y Cuota</h6>
+                                    <p class="text-sm italic">Diagnóstico de los resultados actuales (presente) y la proyección de cierre (futuro).</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cómo va el 'dashboard' principal (Ingresos vs. Cuota, Forecast, Crecimiento, Ticket Promedio)?</li>
+                                        <li>¿Cuál es la proyección ('forecast') de cierre del trimestre (Comprometido, Probable, Mejor Escenario)?</li>
+                                        <li>¿Qué regiones o territorios tienen la mayor desviación contra la cuota?</li>
+                                        <li>¿Estamos alcanzando la meta de productos estratégicos o dependemos de productos de bajo margen?</li>
+                                        <li>¿Dónde somos más eficientes (Sector Público vs. Privado)?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>2. Gestión del Pipeline (Embudo de Ventas)</h6>
+                                    <p class="text-sm italic">Asegurar la salud futura del negocio: que el pipeline sea suficiente y avance correctamente.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Es suficiente la cobertura de 'pipeline' (ej. > 3x) para la cuota del próximo trimestre?</li>
+                                        <li>¿En qué etapa del 'funnel' se están atorando las oportunidades (velocidad del ciclo)?</li>
+                                        <li>¿Qué oportunidades clave están estancadas (sin actividad en >15 días)?</li>
+                                        <li>¿Cuál es nuestra tasa de conversión (Win Rate) y cuáles son los motivos de pérdida más comunes?</li>
+                                        <li>¿Qué competidor se menciona más en las oportunidades perdidas?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>3. Evaluación del Equipo y Productividad</h6>
+                                    <p class="text-sm italic">Gestionar el desempeño individual y la eficiencia del equipo de ventas.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>Ranking de 'Sales Reps' (por cuota YTD) cruzado con el descuento promedio que otorgan (¿Quién vende, pero sacrificando margen?).</li>
+                                        <li>¿Qué actividades clave diferencian a los 'Top Performers' de los 'Bottom Performers'?</li>
+                                        <li>¿Cuál es el tiempo de 'Ramp-up' (tiempo hasta la primera venta) de los nuevos 'Sales Reps'?</li>
+                                        <li>¿Qué 'Sales Reps' tienen un 'forecast' riesgoso (concentrado en 1 o 2 grandes oportunidades)?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>4. Análisis de Clientes (Adquisición y Retención)</h6>
+                                    <p class="text-sm italic">Entender qué clientes se ganan, se pierden y dónde están las oportunidades de crecimiento.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es nuestra tasa de retención (Churn Rate) y por qué perdemos clientes?</li>
+                                        <li>¿Qué clientes 'Clave' (Top 20%) están en riesgo (han disminuido sus compras)?</li>
+                                        <li>¿Dónde hay oportunidades de Venta Cruzada (Cross-Selling) en la base instalada (clientes que compran Producto A pero no Producto B)?</li>
+                                        <li>¿Cuál es el Costo de Adquisición de Cliente (CAC) y el perfil de nuestros clientes más rentables?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>5. Eficiencia y Rentabilidad de la Venta</h6>
+                                    <p class="text-sm italic">Enfocarse en la calidad del ingreso (margen), no solo en la cantidad (ingreso).</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es la tendencia del descuento promedio? ¿In qué regiones o productos se erosiona más el margen?</li>
+                                        <li>¿Cuál es el costo total de la venta (eficiencia del proceso)?</li>
+                                        <li>¿Cómo impacta el nivel de descuento en nuestra tasa de éxito (Win Rate)?</li>
+                                        <li>¿Cuánto tiempo del equipo se dedica a vender productos no rentables o con margen cero?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Area 3: Administración y Finanzas -->
+                         <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">3. Administración y Finanzas</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <h5>Objetivo Clave:</h5>
+                                <p>Garantizar la rentabilidad, la liquidez y el control de costos, gestionando el riesgo. El enfoque es obtener una visión clara de la salud financiera y la eficiencia operativa.</p>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>1. Salud Financiera y Reporteo</h6>
+                                    <p class="text-sm italic">Propósito: Obtener un diagnóstico inmediato de los estados financieros clave y las desviaciones contra los planes.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuáles son las 3 principales variaciones del P&L (Estado de Resultados) contra el presupuesto y 'forecast', especialmente en Gasto Operativo (OpEx)?</li>
+                                        <li>¿Cuál es la salud del Balance General (Razón Corriente, Nivel de Endeudamiento)?</li>
+                                        <li>¿Cuál es la proyección de Flujo de Efectivo (Cash Flow) para los próximos 60 días? ¿Hay riesgos de liquidez?</li>
+                                        <li>¿Cómo va la tendencia de EBITDA, Margen Neto, ROA (Retorno sobre Activos) y ROE (Retorno sobre Patrimonio) comparada con el año pasado?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>2. Control Presupuestal y Gestión de Costos</h6>
+                                    <p class="text-sm italic">Propósito: Asegurar la disciplina financiera y que el gasto esté alineado de forma inteligente al presupuesto.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Qué centros de costo han excedido su presupuesto (OpEx) en monto y porcentaje?</li>
+                                        <li>¿Dónde podemos generar ahorros en Gasto Administrativo (G&A) o gastos de viaje (T&E)?</li>
+                                        <li>¿Qué es más rentable: nuestra flota propia o tercerizar la logística?</li>
+                                        <li>¿Cuáles son los 5 clientes más caros de servir ('Cost-to-Serve')?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>3. Capital de Trabajo y Flujo de Efectivo</h6>
+                                    <p class="text-sm italic">Propósito: Maximizar la eficiencia: convertir el inventario y las ventas en efectivo lo más rápido posible.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es nuestro Ciclo de Conversión de Efectivo (CCC) y sus componentes (Días Inventario, Cuentas por Cobrar, Cuentas por Pagar)?</li>
+                                        <li>¿Qué clientes 'Clave' tienen facturas vencidas a más de 60 días (Reporte de Antigüedad)?</li>
+                                        <li>¿Cuál es el ROI (impacto financiero) de tomar los descuentos por pronto pago de proveedores?</li>
+                                        <li>¿Qué 10% de SKUs (inventario) generan el 80% de nuestro costo de almacenamiento?</li>
+                                        <li>¿Qué clientes principales han empeorado su promedio de días de pago?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>4. Riesgo, Cumplimiento y Auditoría</h6>
+                                    <p class="text-sm italic">Propósito: Proteger a la empresa de riesgos financieros, regulatorios y operativos.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es el riesgo crediticio total de nuestra cartera de clientes?</li>
+                                        <li>¿Estamos en cumplimiento con los 'covenants' (obligaciones contractuales) de nuestros créditos bancarios?</li>
+                                        <li>¿Cuáles son los hallazgos clave de la última auditoría interna (riesgo, control interno)?</li>
+                                        <li>¿Cuál es nuestra exposición al riesgo cambiario (FX) (costos en USD vs. ingresos en MXN)?</li>
+                                        <li>¿Se han detectado transacciones atípicas o anómalas (pagos duplicados, sin OC) que deban revisarse?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>5. Rentabilidad y Finanzas Estratégicas (Modelado)</h6>
+                                    <p class="text-sm italic">Propósito: Actuar como socio estratégico, analizando la rentabilidad a fondo y modelando decisiones futuras.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuáles son los 10 clientes más rentables y los 10 que nos generan pérdidas (Margen Neto)?</li>
+                                        <li>¿Cuál es la rentabilidad real por línea de producto (incluyendo todos los costos directos e indirectos)?</li>
+                                        <li>¿Cuál es el impacto en EBITDA si [simulamos un cambio de precio en 3% o reducción de costo en 5%]?</li>
+                                        <li>¿Cuál es el 'Payback' (Recuperación) y la 'TIR' (Tasa Interna de Retorno) de la inversión en [Proyecto X]?</li>
+                                        <li>¿Qué región (Sucursal) es la menos rentable y por qué (altos descuentos, costo logístico, etc.)?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                         <!-- Area 4: Gerencia de Compras -->
+                         <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">4. Gerencia de Compras</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <h5>Objetivo Clave:</h5>
+                                <p>Optimizar el gasto de la organización y garantizar el suministro de productos clave. El enfoque es la gestión de costos, el desempeño de proveedores y la mitigación de riesgos de la cadena de suministro.</p>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>1. Gestión de Costos y Negociación Estratégica</h6>
+                                    <p class="text-sm italic">Propósito: Ir más allá del precio unitario para analizar el Costo Total de Adquisición (TCO) y la efectividad de la negociación.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Dónde se concentra el 80% de nuestro gasto (Gasto Total) por categoría y proveedor?</li>
+                                        <li>¿Cómo se comparan los precios actuales de SKUs críticos contra el promedio de 12 meses y el precio objetivo?</li>
+                                        <li>¿Cuál es el TCO (Costo Total de Adquisición) real al comparar proveedores de productos similares?</li>
+                                        <li>¿Cuál fue el 'Ahorro Realizado' (Realized Savings) del trimestre vs. el presupuesto?</li>
+                                        <li>¿Cuál es el impacto en COGS (Costo de Mercancía Vendida) de las alzas de precio de proveedores clave?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>2. Desempeño y Riesgo de Proveedores</h6>
+                                    <p class="text-sm italic">Propósito: Medir objetivamente a los proveedores y gestionar la dependencia riesgosa (proveedor único).</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es el 'Supplier Scorecard' (Entregas a Tiempo, Calidad, Pedidos Completos) de los proveedores estratégicos?</li>
+                                        <li>¿Qué SKUs críticos dependen de un 'Single-Source Supplier' (proveedor único) y cuál es el riesgo financiero si falla?</li>
+                                        <li>¿Qué proveedores generan más entregas tardías o incompletas y qué impacto tiene en 'Backorders'?</li>
+                                        <li>¿Qué proveedores estratégicos tienen condiciones de pago desfavorables (<30 días) para renegociar?</li>
+                                        <li>¿Qué contratos de alto impacto están por vencer en 90 días sin un plan de renovación?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>3. Optimización de Inventario y Capital de Trabajo</h6>
+                                    <p class="text-sm italic">Propósito: Conectar Compras con Finanzas y Logística; asegurar que se compre lo necesario, cuando es necesario.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Las órdenes de compra (POs) colocadas cubren la demanda proyectada para 90 días sin crear sobre-stock?</li>
+                                        <li>¿Qué categorías de producto tienen baja 'Rotación de Inventario' y están atando capital de trabajo?</li>
+                                        <li>¿Cuál es la causa raíz de los 'quiebres de stock' (stockouts)? (Falla de proveedor, mal 'planning', etc.).</li>
+                                        <li>¿Cuál es el 'Lead Time' (tiempo de entrega) real de los proveedores vs. el prometido en contrato?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>4. Eficiencia del Proceso de Compra (Procure-to-Pay)</h6>
+                                    <p class="text-sm italic">Propósito: Reducir el costo y el tiempo del proceso de compra interno.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es el 'Tiempo de Ciclo' (Cycle Time) del proceso 'Procure-to-Pay' y dónde están los cuellos de botella?</li>
+                                        <li>¿Qué porcentaje de nuestras compras es 'Gasto No Controlado' (Maverick Spend / sin PO) y en qué departamentos?</li>
+                                        <li>¿Qué proveedores generan más re-trabajo (discrepancias entre PO y factura) para Cuentas por Pagar?</li>
+                                        <li>¿Cuál es la causa raíz y el sobrecosto de las compras "urgentes"?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>5. Sourcing Estratégico y Gestión de Categorías</h6>
+                                    <p class="text-sm italic">Propósito: Elevar el rol de Compras de "poner pedidos" a "gestionar mercados" y desarrollar proveedores a largo plazo.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Nuestra estrategia de 'Sourcing' está consolidada o fragmentada en las categorías clave?</li>
+                                        <li>¿Existen proveedores alternativos para nuestros SKUs más costosos que hoy son 'single source'?</li>
+                                        <li>¿Cómo debemos ajustar la negociación basándonos en las tendencias de precio de materias primas?</li>
+                                        <li>¿Qué proveedores 'Top 10' (en gasto) no tienen contratos a largo plazo?</li>
+                                        <li>¿Nuestros proveedores estratégicos cumplen con las políticas de RSE (Responsabilidad Social) y 'compliance'?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Area 5: Gerencia de Almacén -->
+                         <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">5. Gerencia de Almacén</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <h5>Objetivo Clave:</h5>
+                                <p>Garantizar la custodia, precisión y flujo eficiente del inventario al menor costo operativo posible. El enfoque es optimizar el espacio, el tiempo y la mano de obra.</p>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>1. Precisión de Inventario y Control de Activos</h6>
+                                    <p class="text-sm italic">Propósito: Asegurar que el inventario físico coincida perfectamente con el sistema (WMS/ERP), minimizando pérdidas y obsolescencia.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es la 'Tasa de Exactitud de Inventario' (IRA) por conteo cíclico?</li>
+                                        <li>¿Cuáles son las 3 causas raíz de las 'discrepancias de inventario' (sistema vs. físico)?</li>
+                                        <li>¿Qué productos 'Clase A' (alta rotación) están por debajo del 'Stock de Seguridad'?</li>
+                                        <li>¿Cuál es el valor financiero y el espacio ocupado por el inventario obsoleto (>180 días)?</li>
+                                        <li>¿Qué productos de baja rotación deberían reubicarse o liquidarse?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>2. Eficiencia Operativa y Productividad Laboral</h6>
+                                    <p class="text-sm italic">Propósito: Medir y mejorar el costo y la eficiencia de cada movimiento dentro del almacén.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es la tendencia del 'Costo por Unidad Almacenada' y 'Costo por Pedido Enviado'?</li>
+                                        <li>¿Cuál es el ranking de productividad del equipo de 'picking' y 'packing' (líneas/pedidos por hora)?</li>
+                                        <li>¿En qué zonas se generan "movimientos vacíos" (ineficientes) de los montacargas?</li>
+                                        <li>¿Cuál es el tiempo del ciclo 'Recepción-a-Ubicación' (Dock-to-Stock)?</li>
+                                        <li>¿Qué 5 SKUs generan el mayor costo de 'picking' (por ubicación, peso, etc.)?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>3. Gestión de Capacidad y Optimización del Espacio</h6>
+                                    <p class="text-sm italic">Propósito: Asegurar que cada metro cuadrado del almacén se utilice de la manera más rentable.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es el porcentaje de 'Utilización de Espacio' total? ¿Qué zonas son cuellos de botella (>90%) o desperdicio (<50%)?</li>
+                                        <li>¿Qué productos de alta rotación ('Clase A') están mal ubicados (lejos de embarques)? (Análisis de 'Slotting').</li>
+                                        <li>¿Cuál es la proyección de necesidad de espacio para los próximos 6 meses?</li>
+                                        <li>¿Cuál es el costo de mantener productos de baja rotación en zonas 'Premium'?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>4. Nivel de Servicio y Cumplimiento de Pedidos</h6>
+                                    <p class="text-sm italic">Propósito: Medir la velocidad y precisión con la que el almacén cumple las promesas al cliente.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es nuestra tasa de 'Pedido Perfecto' (a tiempo, completos, sin daños, docs correctos)?</li>
+                                        <li>¿Cuál es el error más común en 'picking' y 'packing' (producto/cantidad incorrecta) y cuándo ocurre?</li>
+                                        <li>¿Cuál es el 'Tiempo de Ciclo del Pedido' (desde que entra la orden hasta que se embarca)?</li>
+                                        <li>¿Cuántos 'Backorders' (pedidos pendientes) son causados por falla de almacén vs. falta de stock de Compras?</li>
+                                        <li>¿Qué pedidos de clientes 'AAA' aún no se han procesado hoy?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>5. Gestión de Activos, Seguridad y Mantenimiento</h6>
+                                    <p class="text-sm italic">Propósito: Mitigar el riesgo operativo, asegurando que el equipo (humano y mecánico) funcione de manera segura y eficiente.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es el reporte de 'Incidentes de Seguridad' (dónde y cuándo)?</li>
+                                        <li>¿Cuál es el cumplimiento del programa de 'Mantenimiento Preventivo' de activos clave (montacargas, racks)?</li>
+                                        <li>¿Cuál es el 'Tiempo de Inactividad' (Downtime) de los montacargas y cómo impacta en horas pico?</li>
+                                        <li>¿Qué zonas del almacén no han sido contadas según el programa de 'Conteo Cíclico'?</li>
+                                        <li>¿Qué productos de 'cadena de frío' han estado en riesgo de salir de temperatura?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Area 6: Gerencia de Recursos Humanos -->
+                         <div class="border rounded-lg bg-gray-50">
+                            <div class="accordion-title sub-accordion-title p-4 flex justify-between items-center">
+                                <h4 class="font-semibold text-gray-800">6. Gerencia de Recursos Humanos</h4>
+                                <svg class="w-5 h-5 text-gray-500 plus" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                            </div>
+                            <div class="accordion-content text-gray-600 pb-4 px-4">
+                                <h5>Objetivo Clave:</h5>
+                                <p>Alinear el capital humano con los objetivos estratégicos del negocio, optimizando la estructura organizacional, gestionando el talento, controlando costos laborales y mitigando riesgos de personal.</p>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>1. Análisis de Fuerza Laboral y Planificación</h6>
+                                    <p class="text-sm italic">Propósito: Entender la composición, costo y eficiencia de la plantilla actual para planificar el futuro.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cómo va el 'Dashboard' de Capital Humano (Headcount vs. Presupuesto, Costo de Nómina, Tasa de Rotación Voluntaria, Tiempo para cubrir vacantes)?</li>
+                                        <li>¿Cuál es el costo promedio por empleado por área (Ventas, Logística, Admin)?</li>
+                                        <li>¿Cómo es nuestro 'Span of Control' (reportes por gerente)? ¿Hay áreas con estructuras "planas" o "altas"?</li>
+                                        <li>¿Qué 5 posiciones tienen la mayor tasa de rotación y cuál es el costo estimado de esa rotación?</li>
+                                        <li>¿Cuál es la proyección de 'headcount' necesaria para el próximo año?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>2. Gestión de Talento y Desempeño</h6>
+                                    <p class="text-sm italic">Propósito: Identificar y retener al talento clave, así como gestionar el bajo desempeño.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es la distribución de la plantilla post 'Evaluación de Desempeño' ('Top', 'Average', 'Low Performers') por área?</li>
+                                        <li>¿Qué 'Top Performers' están en riesgo de fuga (baja compensación, sin promoción, bajo 'engagement')?</li>
+                                        <li>¿Cuál es el perfil (habilidades, experiencia) de nuestros 'Top Performers' en Ventas (para mejorar reclutamiento)?</li>
+                                        <li>¿Qué empleados con 'bajo desempeño' recurrente están en un 'Plan de Mejora' (PIP) formal?</li>
+                                        <li>¿Cuántos puestos 'Críticos' (Dirección/Gerencia) tienen un sucesor 'Listo Ahora' (Plan de Sucesión)?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>3. Eficiencia en Adquisición de Talento (Reclutamiento)</h6>
+                                    <p class="text-sm italic">Propósito: Medir la velocidad, el costo y la calidad de las nuevas contrataciones.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuál es el 'Tiempo para Contratar' (Time to Hire) promedio por nivel de puesto?</li>
+                                        <li>¿Cuál es el 'Costo por Contratación' (Cost per Hire) y qué fuentes de reclutamiento son más eficientes (costo/beneficio)?</li>
+                                        <li>¿Cuál es la 'Calidad de la Contratación' (desempeño en 1ra evaluación de nuevos ingresos)?</li>
+                                        <li>¿Cuál es la tasa de rotación de 'Nuevos Ingresos' (&lt; 1 año)? ¿Algún gerente tiene una tasa atípicamente alta?</li>
+                                        <li>¿Qué porcentaje de vacantes estratégicas se cubre con talento interno (promociones) vs. externo?</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>4. Compensación, Beneficios y Equidad</h6>
+                                    <p class="text-sm italic">Propósito: Asegurar que la empresa pague de forma competitiva, justa y alineada a resultados, controlando el costo total.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Existen brechas salariales (>10%) no justificadas en roles similares entre diferentes áreas (Equidad Salarial Interna)?</li>
+                                        <li>¿Qué tan competitivas son nuestras bandas salariales contra el 'benchmark' del mercado para puestos clave?</li>
+                                        <li>¿Cuál es el 'Ratio de Compensación' (Nómina total / Ingresos Totales) y su evolución?</li>
+                                        <li>¿Cuál es el costo y la tasa de utilización de los beneficios (ej. SGMM), y cuáles son los más valorados?</li>
+                                        <li>¿Cuál es el impacto financiero de un [aumento general del 4.5%] vs. un [fondo basado en desempeño]? (Modelado).</li>
+                                    </ul>
+                                </div>
+                                <div class="border-t pt-4 mt-4">
+                                    <h6>5. Clima Laboral, Cultura y Cumplimiento</h6>
+                                    <p class="text-sm italic">Propósito: Medir el "pulso" de la organización y asegurar una operación de bajo riesgo legal y laboral.</p>
+                                    <hr class="my-3"><p class="text-sm font-semibold text-blue-700">EJEMPLOS:</p>
+                                    <ul class="list-disc pl-5 mt-2 text-sm space-y-1">
+                                        <li>¿Cuáles son los 3 'drivers' (impulsores) y 3 'detractores' del 'engagement' (compromiso) según la última Encuesta de Clima?</li>
+                                        <li>¿Cuál es la tasa de 'Ausentismo' por departamento y hay picos en días específicos (lunes/viernes)?</li>
+                                        <li>¿Cuáles son las 3 razones más comunes de renuncia voluntaria (según Entrevistas de Salida)?</li>
+                                        <li>¿Qué porcentaje de la plantilla tiene cursos de 'compliance' obligatorios (ej. NOM-035) vencidos?</li>
+                                        <li>¿Cuál es el pasivo laboral total por vacaciones no tomadas?</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const accordionTitles = document.querySelectorAll('.accordion-title');
+            accordionTitles.forEach(title => {
+                title.addEventListener('click', (event) => {
+                    const content = title.nextElementSibling;
+                    const isActive = title.classList.contains('active');
+                    
+                    // Main sections logic
+                    if (title.parentElement.parentElement.id === 'accordion-container') {
+                        document.querySelectorAll('#accordion-container > .bg-white .accordion-title').forEach(t => {
+                            if (t !== title) {
+                                t.classList.remove('active');
+                                if(t.nextElementSibling) t.nextElementSibling.classList.remove('active');
+                            }
+                        });
+                    }
+                    
+                    title.classList.toggle('active');
+                    if(content) content.classList.toggle('active');
+                    event.stopPropagation();
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
+
